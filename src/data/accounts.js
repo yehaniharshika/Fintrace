@@ -1,0 +1,18 @@
+export const ACCOUNTS = [
+  { id: '541ACU', code: '541ACUM', name: 'Accumulated Funds',         alias: 'Accum'       },
+  { id: '550ADV', code: '550ADVT', name: 'Advertising',               alias: 'Advertising' },
+  { id: '550BNK', code: '550BNKC', name: 'Bank Charges',              alias: 'Bank Charges'},
+  { id: '550BSD', code: '550BSAD', name: 'Business & Admin Services', alias: 'Bus.&Adm.Exp'},
+  { id: '550BPR', code: '550BPRO', name: 'Business Promotions',       alias: 'Promotions'  },
+  { id: '541CHG', code: '541CHGS', name: 'Charges Against Capital',   alias: 'Charges'     },
+  { id: '144PCT', code: '144PCPT', name: 'Computer Parts',            alias: 'Parts'       },
+  { id: '144CMP', code: '144CMPT', name: 'Computers',                 alias: 'Computer'    },
+  { id: '200BNK', code: '200BANK', name: 'Main Bank Account',         alias: 'Bank'        },
+  { id: '100CSH', code: '100CASH', name: 'Petty Cash',                alias: 'Cash'        },
+  { id: '300SAL', code: '300SALY', name: 'Salaries Payable',          alias: 'Salaries'    },
+  { id: '550PHN', code: '550PHON', name: 'Telephone & Internet',      alias: 'Telephone'   },
+  { id: '550ELC', code: '550ELEC', name: 'Electricity',               alias: 'Electricity' },
+  { id: '550RNT', code: '550RENT', name: 'Rent Expense',              alias: 'Rent'        },
+  { id: '550TRV', code: '550TRVL', name: 'Travel & Transport',        alias: 'Travel'      },
+  { id: '550ADM', code: '550ADMN', name: 'Admin Expenses',            alias: 'Admin'       },
+]
